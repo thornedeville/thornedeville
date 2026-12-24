@@ -6,4 +6,4 @@ Right now I work on agentic engineering, machine learning and system design. I'v
 
 My projects are private for now. Ask me and I'll walk you through them.
 
-Contact: mrishoabdulaziz@gmail.com
+Contact me at: mrishoabdulaziz@gmail.com
